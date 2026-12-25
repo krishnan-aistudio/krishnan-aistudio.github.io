@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrameSort – Gallery Organizer</title>
+<meta name="description" content="FrameSort is an Android app that sorts your photos into categories, finds text in them and helps you clear out copies. The sorting happens on your phone.">
+<meta property="og:title" content="FrameSort – Gallery Organizer">
+<meta property="og:description" content="An Android app that sorts your photos on your phone.">
+<meta property="og:image" content="https://krishnan-aistudio.github.io/img/share.jpg">
+<meta name="theme-color" content="#17a792">
+<link rel="icon" href="img/icon.png">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#0b2f2b;font:17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.band{padding:clamp(36px,6vw,80px) max(5vw,16px)}
+.in{max-width:1120px;margin:auto}
+h1,h2,h3,p{margin:0}
+h1,h2{line-height:1.08;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,60px)}
+h2{font-size:clamp(28px,4vw,40px)}
+h3{font-size:20px;margin:20px 0 4px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #f59e0b;outline-offset:4px;border-radius:4px}
+.phone{border:5px solid #0c2925;border-radius:30px;background:#0c2925;width:100%}
+.hero{background:linear-gradient(135deg,#0f8473,#0b5f55);color:#fff;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;margin-bottom:clamp(24px,5vw,56px)}
+.brand img{border-radius:11px}
+.hero p{font-size:19px;margin-top:20px;max-width:30em}
+.hero .soon{font-weight:600;color:#bff5e6}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:calc(-1*clamp(70px,10vw,150px))}
+.pair img+img{margin-top:56px}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:36px}
+.shot{height:340px;overflow:hidden;border-radius:30px 30px 0 0;border-bottom:1px solid #0c2925}
+.priv{background:#d9f5ec}
+.priv .in{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(20px,5vw,72px)}
+.priv p+p{margin-top:14px}
+footer{background:#0b2f2b;color:#e3f6f1}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 32px}
+footer a{padding:10px 0}
+footer span{padding:10px 0;margin-right:auto}
+@media(max-width:720px){
+ .hero .in,.priv .in,.feats{grid-template-columns:1fr}
+ .pair{max-width:420px}
+ .shot{max-width:340px}
+}
+</style>
+</head>
+<body>
+<header class="hero band"><div class="in">
+ <div>
+  <div class="brand"><img src="img/icon.png" width="44" height="44" alt="">FrameSort</div>
+  <h1>Your photos, sorted.</h1>
+  <p>FrameSort is a gallery organizer for Android. It groups your photos by what is in them, so the bill, the beach and the birthday are each easy to find.</p>
+  <p class="soon">Coming to Google Play.</p>
+ </div>
+ <div class="pair">
+  <img class="phone" src="img/photos.jpg" width="600" height="1062" alt="The Photos tab, with photos grouped by day">
+  <img class="phone" src="img/categories.jpg" width="600" height="1062" alt="Smart Categories such as Bills, Food and Nature">
+ </div>
+</div></header>
+<main>
+<section class="band"><div class="in">
+ <h2>Find it, clean it, keep it tidy</h2>
+ <div class="feats">
+  <div><div class="shot"><img class="phone" src="img/categories.jpg" width="600" height="1062" loading="lazy" alt=""></div>
+   <h3>Smart Categories</h3><p>Bills, documents, food, travel, festivals and more, filled in after a scan. You can change any of them or add your own.</p></div>
+  <div><div class="shot"><img class="phone" src="img/search.jpg" width="600" height="1062" loading="lazy" alt="The search screen"></div>
+   <h3>Search</h3><p>Look for a word on a receipt, a date, or a kind of photo. FrameSort can read the text inside your pictures.</p></div>
+  <div><div class="shot"><img class="phone" src="img/cleanup.jpg" width="600" height="1062" loading="lazy" alt="The Clean-up tab with storage and suggestions"></div>
+   <h3>Clean-up</h3><p>See duplicate, similar, blurred and large files. Nothing is deleted until you review it and confirm.</p></div>
+ </div>
+</div></section>
+<section class="band priv"><div class="in">
+ <h2>Your photos stay on your phone</h2>
+ <div><p>Sorting, search and text reading all run on the phone. FrameSort does not upload your photos, and there is no account to create.</p>
+ <p>The app shows ads from Google AdMob, which collects data such as your advertising ID. The <a href="https://github.com/krishnan-aistudio/Photo-organiser/blob/main/PRIVACY_POLICY.md">privacy policy</a> lists everything the app reads and keeps.</p></div>
+</div></section>
+</main>
+<footer class="band" style="padding-block:28px"><div class="in">
+ <span>FrameSort – Gallery Organizer</span>
+ <a href="https://github.com/krishnan-aistudio/Photo-organiser/blob/main/PRIVACY_POLICY.md">Privacy policy</a>
+ <a href="mailto:krishnan.aistudio@gmail.com">krishnan.aistudio@gmail.com</a>
+</div></footer>
+</body>
+</html>
